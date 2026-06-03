@@ -41,6 +41,7 @@ PPTXファイルを上書きしない。変更のたびに新バージョンで�
 | Edit or create from template | Read [editing.md](editing.md) |
 | Create from scratch | **`pptx_generate` MCP を使う**（PptxGenJSコードを直接書かない） |
 | Create with OOXML SlideKit | Read [slidekit.md](slidekit.md) |
+| Add realistic LP/BLP/HLP mockup images | Read [image2-lp-mockups.md](image2-lp-mockups.md) |
 
 ---
 
